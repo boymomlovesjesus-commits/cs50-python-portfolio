@@ -210,8 +210,6 @@ They are shared publicly for portfolio purposes only.
 If you’d like to connect or discuss any of the projects, feel free to reach out.
 <div align="center">
 
-![Boymomlovesjesus | Python Developer Footer](https://copilot.microsoft.com/th/id/BCO.18786f71-31cf-4a27-9075-c5dee8de580f.png)
-
  Made with ❤️ by Boymomlovesjesus
 
 </div>
