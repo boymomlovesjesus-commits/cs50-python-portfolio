@@ -5,7 +5,7 @@
 ![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)
 ![License](https://img.shields.io/badge/Code%20Portfolio-Personal-green)
 
-<img width="4032" height="573" alt="image" src="https://github.com/user-attachments/assets/2453375e-868a-480c-bc17-99892a44298f" />
+![Advent Banner](advent-banner.png)
 
 
 
