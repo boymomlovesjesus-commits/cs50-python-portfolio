@@ -7,17 +7,7 @@
 
 ![Advent Banner](advent-banner.png)
 
-
-
-# CS50 Python Portfolio
-
-Welcome to my CS50P portfolio — a collection of projects completed while studying **Harvard’s CS50 Introduction to Programming with Python**.
-
-</div>
-
-
-
-# CS50 Python Portfolio
+ CS50 Python Portfolio
 
  📿 A Journey of Faith, Learning, and Growth
 
