@@ -77,8 +77,8 @@ I love learning, creating, and improving — one project at a time.
 | Week 0 – Functions & Variables | ✅ Completed |
 | Week 1 – Conditionals | ✅ Completed |
 | Week 2 – Loops | ✅ Completed |
-| Week 3 – Exceptions | ⏳ In Progress |
-| Week 4 – Libraries | 🔜 Coming Up |
+| Week 3 – Exceptions | ✅ Completed |
+| Week 4 – Libraries | ⏳ In Progress |
 | Week 5 – Unit Tests | 🔜 Coming Up |
 | Week 6 – File I/O | 🔜 Coming Up |
 | Week 7 – Regular Expressions | 🔜 Coming Up |
@@ -106,12 +106,12 @@ I love learning, creating, and improving — one project at a time.
 | Week 0 | Functions & Variables | ✔️ Done |
 | Week 1 | Conditionals | ✔️ Done |
 | Week 2 | Loops | ✔️ Done  |
-| Week 3 | Exceptions | September 2026 |
-| Week 4 | Libraries | September 2026 |
-| Week 5 | Unit Tests | September 2026 |
-| Week 6 | File I/O | October 2026 |
-| Week 7 | Regular Expressions | October 2026 |
-| Week 8 | OOP | November 2026 |
+| Week 3 | Exceptions | ✔️ Done  |
+| Week 4 | Libraries | December 2026 |
+| Week 5 | Unit Tests | TBD |
+| Week 6 | File I/O | TBD |
+| Week 7 | Regular Expressions | TBD |
+| Week 8 | OOP | TBD |
 
 </div>
 ## 🛠️ Current Tools I’m Using
