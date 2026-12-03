@@ -56,14 +56,24 @@ week8/
 ![Copilot](https://img.shields.io/badge/Assistant-Microsoft%20Copilot-00ADEF?logo=microsoft&logoColor=white)
 
 </div>
-## 👤 About Me
+## 📿 A Journey of Faith, Learning, and Growth
 
+Like the beads of a rosary, each lesson, project, and challenge in CS50P represents another step forward in my learning journey. Through patience, practice, and perseverance, I continue building my Python skills one problem at a time.
+
+This portfolio documents that journey, from my first Python programs to more advanced projects. Every completed week reflects growth, not only as a programmer but also as a lifelong learner committed to continuous improvement.
+
+### Current Progress
+
+✅ Week 0 – Functions & Variables  
+✅ Week 1 – Conditionals  
+✅ Week 2 – Loops  
+✅ Week 3 – Exceptions  
+🚧 Week 4 – Libraries (In Progress)
+
+> "The Lord directs the steps of the godly. He delights in every detail of their lives." – Psalm 37:23
 <div align="center">
 
-### Hi, I'm **Boymomlovesjesus** — a passionate Python learner and CS50P student.
 
-I’m currently studying **Harvard’s CS50 Introduction to Programming with Python**, building projects each week to strengthen my skills and grow as a developer.  
-I love learning, creating, and improving — one project at a time.
 
 💻 **Interests:** Python, GitHub, VS Code, CS50, AI tools  
 🎯 **Goals:** Complete CS50P, deepen my understanding of programming, and build real-world projects  
@@ -147,9 +157,7 @@ I love learning, creating, and improving — one project at a time.
 </div>
 <div align="center">
 
-### 🎨 About Me Banner
 
-![About Me Banner](https://dummyimage.com/1200x200/000000/ff0000&text=Boymomlovesjesus+%7C+Python+Developer)
 
 </div>
 ## 💬 Contact & Social Links
