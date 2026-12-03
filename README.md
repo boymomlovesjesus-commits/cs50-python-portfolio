@@ -5,7 +5,8 @@
 ![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)
 ![License](https://img.shields.io/badge/Code%20Portfolio-Personal-green)
 
-![Boymomlovesjesus | Python Developer](https://copilot.microsoft.com/th/id/BCO.b9b8b6b3-3e3b-4139-9e02-9c4168557d03.png)
+<img width="4032" height="573" alt="image" src="https://github.com/user-attachments/assets/73ac727f-1f43-4872-83e4-c4ab4545e429" />
+
 
 # CS50 Python Portfolio
 
