@@ -19,8 +19,21 @@ Welcome to my CS50P portfolio — a collection of projects completed while study
 
 # CS50 Python Portfolio
 
-This repository contains my personal solutions and projects from **Harvard’s CS50P – Introduction to Programming with Python**.  
-I’m using this space to document my progress, practice clean coding habits, and build a public portfolio of my work as I learn Python.
+ 📿 A Journey of Faith, Learning, and Growth
+
+Like the beads of a rosary, each lesson, project, and challenge in CS50P represents another step forward in my learning journey. Through patience, practice, and perseverance, I continue building my Python skills one problem at a time.
+
+This portfolio documents that journey, from my first Python programs to more advanced projects. Every completed week reflects growth, not only as a programmer but also as a lifelong learner committed to continuous improvement.
+
+### Current Progress
+
+✅ Week 0 – Functions & Variables  
+✅ Week 1 – Conditionals  
+✅ Week 2 – Loops  
+✅ Week 3 – Exceptions  
+🚧 Week 4 – Libraries (In Progress)
+
+> "The Lord directs the steps of the godly. He delights in every detail of their lives." – Psalm 37:23
 
 ## Course Overview
 CS50P covers foundational programming concepts, including:
@@ -55,48 +68,11 @@ week8/
 ![CS50](https://img.shields.io/badge/Course-Harvard%20CS50P-red?logo=harvard&logoColor=white)
 ![Copilot](https://img.shields.io/badge/Assistant-Microsoft%20Copilot-00ADEF?logo=microsoft&logoColor=white)
 
-</div>
-## 📿 A Journey of Faith, Learning, and Growth
-
-Like the beads of a rosary, each lesson, project, and challenge in CS50P represents another step forward in my learning journey. Through patience, practice, and perseverance, I continue building my Python skills one problem at a time.
-
-This portfolio documents that journey, from my first Python programs to more advanced projects. Every completed week reflects growth, not only as a programmer but also as a lifelong learner committed to continuous improvement.
-
-### Current Progress
-
-✅ Week 0 – Functions & Variables  
-✅ Week 1 – Conditionals  
-✅ Week 2 – Loops  
-✅ Week 3 – Exceptions  
-🚧 Week 4 – Libraries (In Progress)
-
-> "The Lord directs the steps of the godly. He delights in every detail of their lives." – Psalm 37:23
-<div align="center">
-
-
 
 💻 **Interests:** Python, GitHub, VS Code, CS50, AI tools  
 🎯 **Goals:** Complete CS50P, deepen my understanding of programming, and build real-world projects  
 ❤️ **Fun fact:** My username reflects my faith and my family — two things that inspire everything I do.
 
-</div>
-## 📈 Learning Progress Tracker
-
-<div align="center">
-
-| Topic | Status |
-|-------|--------|
-| Week 0 – Functions & Variables | ✅ Completed |
-| Week 1 – Conditionals | ✅ Completed |
-| Week 2 – Loops | ✅ Completed |
-| Week 3 – Exceptions | ✅ Completed |
-| Week 4 – Libraries | ⏳ In Progress |
-| Week 5 – Unit Tests | 🔜 Coming Up |
-| Week 6 – File I/O | 🔜 Coming Up |
-| Week 7 – Regular Expressions | 🔜 Coming Up |
-| Week 8 – Object-Oriented Programming | 🔜 Coming Up |
-
-</div>
 ## 🎯 Future Goals
 
 <div align="center">
@@ -246,7 +222,7 @@ If you’d like to connect or discuss any of the projects, feel free to reach ou
 
 ![Boymomlovesjesus | Python Developer Footer](https://copilot.microsoft.com/th/id/BCO.18786f71-31cf-4a27-9075-c5dee8de580f.png)
 
-### Made with ❤️ by Boymomlovesjesus
+ Made with ❤️ by Boymomlovesjesus
 
 </div>
 
