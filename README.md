@@ -1,9 +1,11 @@
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python&logoColor=white)
-![CS50](https://img.shields.io/badge/Harvard-CS50P-red?logo=harvard&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)
-![License](https://img.shields.io/badge/Code%20Portfolio-Personal-green)
+## Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
 
 ![Advent Banner](advent-banner.png)
 
